@@ -12,19 +12,15 @@ Web app	Python, Flask, SQLite	`flask-version/`
 Web app	Python, Django, SQLite	`django-version/`
 ---
 Screenshots
-```markdown
-![Attendance register](docs/screenshots/01.png)
-![Dashboard](docs/screenshots/Screenshot%202026-12-22%20083809.png)
-![Weekly printable report](docs/screenshots/weekly-report.png)
-```
 ### Attendance register
 ![Attendance register](docs/screenshots/01.png)
+![Attendance register](docs/screenshots/02.png)
 
 ### Dashboard
-![Dashboard](docs/screenshots/dashboard.png)
+![Dashboard](docs/screenshots/03.png)
 
 ### Weekly printable report
-![Weekly printable report](docs/screenshots/weekly-report.png)
+![Weekly printable report](docs/screenshots/04.png)
 
 ### Student attendance history
 ![Student page](docs/screenshots/student-page.png)
