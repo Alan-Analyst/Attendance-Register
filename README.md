@@ -15,8 +15,8 @@ Screenshots
 > Add your own screenshots here, using **made-up demo data only** (never real students).
 > Save the images in `docs/screenshots/` and link them like this:
 ```markdown
-![Attendance register](docs/screenshots/Screenshot 2026-12-22 083809.png)
-![Dashboard](docs/screenshots/dashboard.png)
+![Attendance register](docs/screenshots/01.png)
+![Dashboard](docs/screenshots/Screenshot%202026-12-22%20083809.png)
 ![Weekly printable report](docs/screenshots/weekly-report.png)
 ```
 ---
