@@ -23,7 +23,7 @@ Screenshots
 ![Weekly printable report](docs/screenshots/04.png)
 
 ### Student attendance history
-![Student page](docs/screenshots/student-page.png)
+![Student page](docs/screenshots/08.png)
 ---
 Features
 Attendance
