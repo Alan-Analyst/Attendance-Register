@@ -112,3 +112,10 @@ Author
 GitHub: alan-analyst
 LinkedIn: your profile
 Email: [your email]
+
+# Easy to use POS system for a bookstore 
+
+![DOGIMAGE!](/github_images/Screenshot 2026-12-22 083809.PNG)
+![DOGIMAGE!](/github_images/02.PNG)
+![DOGIMAGE!](/github_images/03.PNG)
+![DOGIMAGE!](/github_images/04.PNG)
