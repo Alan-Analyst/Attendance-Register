@@ -109,6 +109,6 @@ This repository contains no real student data. The database and secret key are k
 ---
 Author
 [Alan], computing teacher, Kurdistan Region of Iraq
-GitHub: your-username
+GitHub: alan-analyst
 LinkedIn: your profile
 Email: [your email]
