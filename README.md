@@ -12,13 +12,22 @@ Web app	Python, Flask, SQLite	`flask-version/`
 Web app	Python, Django, SQLite	`django-version/`
 ---
 Screenshots
-> Add your own screenshots here, using **made-up demo data only** (never real students).
-> Save the images in `docs/screenshots/` and link them like this:
 ```markdown
 ![Attendance register](docs/screenshots/01.png)
 ![Dashboard](docs/screenshots/Screenshot%202026-12-22%20083809.png)
 ![Weekly printable report](docs/screenshots/weekly-report.png)
 ```
+### Attendance register
+![Attendance register](docs/screenshots/01.png)
+
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Weekly printable report
+![Weekly printable report](docs/screenshots/weekly-report.png)
+
+### Student attendance history
+![Student page](docs/screenshots/student-page.png)
 ---
 Features
 Attendance
