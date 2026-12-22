@@ -24,6 +24,12 @@ Screenshots
 
 ### Student attendance history
 ![Student page](docs/screenshots/08.png)
+
+### More Features
+![05](docs/screenshots/05.png)
+![05](docs/screenshots/06.png)
+![05](docs/screenshots/07.png)
+
 ---
 Features
 Attendance
@@ -115,12 +121,4 @@ This repository contains no real student data. The database and secret key are k
 Author
 [Alan], computing teacher, Kurdistan Region of Iraq
 GitHub: alan-analyst
-LinkedIn: your profile
-Email: [your email]
-
-# Easy to use POS system for a bookstore 
-
-![DOGIMAGE!](/github_images/Screenshot 2026-12-22 083809.PNG)
-![DOGIMAGE!](/github_images/02.PNG)
-![DOGIMAGE!](/github_images/03.PNG)
-![DOGIMAGE!](/github_images/04.PNG)
+Email: [alananalyst00@gmail.com]
